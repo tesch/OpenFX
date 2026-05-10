@@ -7,6 +7,7 @@
 
 #include "stddef.h" // for size_t
 #include <limits.h> // for INT_MIN & INT_MAX
+#include <stdbool.h>
 
 #ifdef __cplusplus
 extern "C" {
